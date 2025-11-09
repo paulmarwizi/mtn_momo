@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625545247425",
+    "project_id": "mtn-momo-e0170",
+    "storage_bucket": "mtn-momo-e0170.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625545247425:android:b929d2727594d7fc6fb240",
+        "android_client_info": {
+          "package_name": "com.example.momoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_bXiVxqiDsa4CBrbXMmvmckwwRk7KKDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

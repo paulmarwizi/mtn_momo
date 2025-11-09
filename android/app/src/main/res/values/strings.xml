@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MoMo App</string>
+    <string name="nfc_service_description">NFC Payment Service</string>
+</resources>
